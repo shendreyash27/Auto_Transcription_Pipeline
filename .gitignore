@@ -1,0 +1,11 @@
+# Ignore Audio and Output Files
+*.wav
+*.txt
+Only Audio/
+Transcripts/
+Generated Titles/
+
+# Ignore Python Cache and Environment Files
+__pycache__/
+*.py[cod]
+.env
